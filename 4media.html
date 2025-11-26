@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción de Electivos 4os Medio- Colegio Hispano Chileno El Pilar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Inscripción de Electivos</h1>
+        <h2>Colegio Hispano Chileno El Pilar</h2>
+        <form id="electiveForm" action="submit.php" method="POST">
+            <div class="form-group">
+                <label for="apellidos">Apellidos:</label>
+                <input type="text" id="apellidos" name="apellidos" required>
+            </div>
+            <div class="form-group">
+                <label for="nombres">Nombres:</label>
+                <input type="text" id="nombres" name="nombres" required>
+            </div>
+            <div class="form-group">
+                <label for="curso">Curso:</label>
+                <!-- <input type="text" id="curso" name="curso" required> -->
+                <select id="curso" name="curso" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="4 Media A">4 Media A</option>
+                    <option value="4 Media B">4 Media B</option>
+                    <option value="4 Media C">4 Media C</option>
+                    </select>
+            </div>
+
+            <div class="form-group">
+                <label for="electivo1">Electivo Prioridad 1:</label>
+                <select id="electivo1" name="electivo1" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="Economía">Economía (Historia)</option>
+                    <option value="Biología">Biología Celular y Molecular</option>
+                    <option value="Ciencias del Ejercicio">Ciencias del Ejercicio (Edu. Física)</option>
+                    <option value="Artes">Artes</option>
+                </select>
+            </div>
+
+            <!-- <div class="form-group">
+                <label for="electivo2">Electivo Prioridad 2:</label>
+                <select id="electivo2" name="electivo2">
+                    <option value="">Seleccione una opción</option>
+                    <option value="Filosofia">Filosofía</option>
+                    <option value="Fisica">Física</option>
+                    <option value="Estilo de Vida Saludable">Estilo de Vida Saludable</option>
+                    <option value="Artes">Artes</option>
+                </select>
+            </div> -->
+
+            <button type="submit">Enviar Inscripción</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
